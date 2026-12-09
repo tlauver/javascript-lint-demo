@@ -1,6 +1,7 @@
 // Intentional ESLint errors for demonstration: no-var, no-unused-vars, eqeqeq.
 var clicks = 0;
 const unusedMessage = "ESLint will flag this unused variable";
+var unusedClickLimit = 10;
 
 document.querySelector("#increment").addEventListener("click", () => {
   clicks += 1;
